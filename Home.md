@@ -6,6 +6,7 @@ if needed command cd (change directory)<br>
 cd tothefolder<br>
 javac GaustTaker.java<br> 
 
+(tothefolder should be a path to the folder)
 In Use with paths for packages should the syntax<code>javac -d . GaustTaker.java</code>
 and the package path at top of the file 
 helping to build the directories from given path of package-row in source.<br>
